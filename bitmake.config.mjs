@@ -6,7 +6,7 @@ const destDir = "${binaryRoot}";
 
 export default {
   "bundle:zlib": {
-    sourceUrl: "https://zlib.net/zlib-1.3.2.tar.gz",
+    sourceUrl: "https://www.zlib.net/fossils/zlib-1.3.2.tar.gz",
     action: "configure",
     variables: {
       prefix,
@@ -79,7 +79,7 @@ export default {
     destDir,
   },
   "bundle:libnetq": {
-    sourceUrl: "https://github.com/libnetq/libnetq/archive/refs/tags/v1.1.0.tar.gz",
+    sourceUrl: "https://github.com/libnetq/libnetq/archive/refs/tags/v1.2.0.tar.gz",
     action: "cmake",
     cacheVariables: {
       CMAKE_PREFIX_PATH: destDir + prefix,
